@@ -77,6 +77,36 @@ go install github.com/escribanoruben/tale/cmd/tale@v0.1.1
 
 Ensure `$(go env GOPATH)/bin` is on your `PATH`, then run `tale`.
 
+#### Homebrew (macOS / Linux)
+
+Install [Homebrew](https://brew.sh), then add the tap once and install or upgrade `tale` like any other formula:
+
+```bash
+brew tap escribanoruben/tap https://github.com/escribanoruben/homebrew-tap
+brew install tale
+```
+
+```bash
+brew upgrade tale
+```
+
+Binaries are pulled from [GitHub Releases](https://github.com/escribanoruben/tale/releases); the tap lives at [escribanoruben/homebrew-tap](https://github.com/escribanoruben/homebrew-tap).
+
+#### Scoop (Windows)
+
+Install [Scoop](https://scoop.sh), then add the bucket once:
+
+```powershell
+scoop bucket add escribanoruben https://github.com/escribanoruben/scoop-bucket
+scoop install escribanoruben/tale
+```
+
+```powershell
+scoop update tale
+```
+
+Binaries come from GitHub Releases; manifests are in [escribanoruben/scoop-bucket](https://github.com/escribanoruben/scoop-bucket).
+
 #### Pre-built binary (no Go required)
 
 Download from [GitHub Releases](https://github.com/escribanoruben/tale/releases/latest):
